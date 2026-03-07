@@ -1,0 +1,1341 @@
+[
+    {
+        "id": "pm-kisan",
+        "name": "PM-KISAN Samman Nidhi",
+        "nameHi": "पीएम-किसान सम्मान निधि",
+        "ministry": "Ministry of Agriculture & Farmers Welfare",
+        "type": "central",
+        "category": [
+            "agriculture",
+            "financial-support"
+        ],
+        "eligibility": {
+            "maxIncome": 200000,
+            "occupations": [
+                "farmer"
+            ],
+            "ageMin": 18,
+            "ageMax": null,
+            "gender": "all",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "₹6,000 per year in 3 equal installments directly to bank account",
+        "benefitsHi": "₹6,000 प्रति वर्ष 3 समान किस्तों में सीधे बैंक खाते में",
+        "applicationUrl": "https://pmkisan.gov.in",
+        "description": "Income support of ₹6,000 per year for small and marginal farmer families with cultivable land holding.",
+        "descriptionHi": "खेती योग्य भूमि वाले छोटे और सीमांत किसान परिवारों के लिए ₹6,000 प्रति वर्ष की आय सहायता।",
+        "documents": [
+            "Aadhaar Card",
+            "Land Records",
+            "Bank Account Details"
+        ],
+        "steps": [
+            "Visit pmkisan.gov.in",
+            "Click 'New Farmer Registration'",
+            "Enter Aadhaar number and captcha",
+            "Fill in personal and land details",
+            "Submit and note registration number"
+        ]
+    },
+    {
+        "id": "ayushman-bharat",
+        "name": "Ayushman Bharat - PMJAY",
+        "nameHi": "आयुष्मान भारत - पीएमजेएवाई",
+        "ministry": "Ministry of Health & Family Welfare",
+        "type": "central",
+        "category": [
+            "healthcare"
+        ],
+        "eligibility": {
+            "maxIncome": 500000,
+            "occupations": [
+                "any"
+            ],
+            "ageMin": 0,
+            "ageMax": null,
+            "gender": "all",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "Health insurance cover of ₹5 lakh per family per year for secondary and tertiary hospitalization",
+        "benefitsHi": "माध्यमिक और तृतीयक अस्पताल में भर्ती के लिए प्रति परिवार ₹5 लाख का स्वास्थ्य बीमा",
+        "applicationUrl": "https://beneficiary.nha.gov.in",
+        "description": "World's largest health assurance scheme providing free health cover to economically vulnerable families.",
+        "descriptionHi": "आर्थिक रूप से कमजोर परिवारों को मुफ्त स्वास्थ्य कवर प्रदान करने वाली दुनिया की सबसे बड़ी स्वास्थ्य आश्वासन योजना।",
+        "documents": [
+            "Aadhaar Card",
+            "Ration Card",
+            "Income Certificate"
+        ],
+        "steps": [
+            "Visit pmjay.gov.in or nearest CSC center",
+            "Check eligibility using Aadhaar/ration card number",
+            "If eligible, get Ayushman card generated",
+            "Visit any empaneled hospital for cashless treatment"
+        ]
+    },
+    {
+        "id": "pm-awas-yojana",
+        "name": "PM Awas Yojana",
+        "nameHi": "प्रधानमंत्री आवास योजना",
+        "ministry": "Ministry of Housing & Urban Affairs",
+        "type": "central",
+        "category": [
+            "housing"
+        ],
+        "eligibility": {
+            "maxIncome": 300000,
+            "occupations": [
+                "any"
+            ],
+            "ageMin": 21,
+            "ageMax": null,
+            "gender": "all",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "Subsidy up to ₹2.67 lakh on home loan interest for building or buying first house",
+        "benefitsHi": "पहला घर बनाने या खरीदने के लिए होम लोन ब्याज पर ₹2.67 लाख तक की सब्सिडी",
+        "applicationUrl": "https://pmaymis.gov.in",
+        "description": "Affordable housing scheme for economically weaker sections and low-income groups.",
+        "descriptionHi": "आर्थिक रूप से कमजोर वर्गों और निम्न-आय समूहों के लिए किफायती आवास योजना।",
+        "documents": [
+            "Aadhaar Card",
+            "Income Certificate",
+            "Property Documents",
+            "Bank Account"
+        ],
+        "steps": [
+            "Visit pmaymis.gov.in",
+            "Click 'Citizen Assessment'",
+            "Select 'Benefits under other 3 components'",
+            "Enter Aadhaar number",
+            "Fill application form with income and property details",
+            "Submit and track application"
+        ]
+    },
+    {
+        "id": "mudra-yojana",
+        "name": "PM MUDRA Yojana",
+        "nameHi": "प्रधानमंत्री मुद्रा योजना",
+        "ministry": "Ministry of Finance",
+        "type": "central",
+        "category": [
+            "business",
+            "financial-support"
+        ],
+        "eligibility": {
+            "maxIncome": 1000000,
+            "occupations": [
+                "self-employed",
+                "business"
+            ],
+            "ageMin": 18,
+            "ageMax": null,
+            "gender": "all",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "Collateral-free loans up to ₹10 lakh for small businesses (Shishu: ₹50K, Kishore: ₹5L, Tarun: ₹10L)",
+        "benefitsHi": "छोटे व्यवसायों के लिए ₹10 लाख तक का बिना गारंटी ऋण",
+        "applicationUrl": "https://www.mudra.org.in",
+        "description": "Provides micro-finance loans to small/micro enterprises and individuals for starting or expanding businesses.",
+        "descriptionHi": "व्यवसाय शुरू करने या विस्तार करने के लिए छोटे उद्यमों को सूक्ष्म-वित्त ऋण प्रदान करता है।",
+        "documents": [
+            "Aadhaar Card",
+            "PAN Card",
+            "Business Plan",
+            "Address Proof",
+            "Bank Statements"
+        ],
+        "steps": [
+            "Approach any bank, NBFC, or MFI",
+            "Submit MUDRA loan application",
+            "Provide business plan and KYC documents",
+            "Loan sanctioned based on assessment",
+            "No collateral required for loans up to ₹10 lakh"
+        ]
+    },
+    {
+        "id": "sukanya-samriddhi",
+        "name": "Sukanya Samriddhi Yojana",
+        "nameHi": "सुकन्या समृद्धि योजना",
+        "ministry": "Ministry of Finance",
+        "type": "central",
+        "category": [
+            "women-child",
+            "financial-support"
+        ],
+        "eligibility": {
+            "maxIncome": null,
+            "occupations": [
+                "any"
+            ],
+            "ageMin": 0,
+            "ageMax": 10,
+            "gender": "female",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "High-interest savings account (8.2% p.a.) for girl child education and marriage expenses",
+        "benefitsHi": "बालिका की शिक्षा और विवाह के लिए उच्च-ब्याज बचत खाता (8.2% प्रति वर्ष)",
+        "applicationUrl": "https://www.indiapost.gov.in",
+        "description": "Small savings scheme for girl child with attractive interest rate and tax benefits under Section 80C.",
+        "descriptionHi": "आकर्षक ब्याज दर और धारा 80C के तहत कर लाभ के साथ बालिका के लिए लघु बचत योजना।",
+        "documents": [
+            "Girl Child Birth Certificate",
+            "Parent's Aadhaar & PAN",
+            "Address Proof"
+        ],
+        "steps": [
+            "Visit nearest Post Office or authorized bank",
+            "Fill Sukanya Samriddhi account opening form",
+            "Submit birth certificate of girl child",
+            "Deposit minimum ₹250 to open account",
+            "Continue annual deposits of min ₹250 to max ₹1.5 lakh"
+        ]
+    },
+    {
+        "id": "scholarship-sc",
+        "name": "Post-Matric Scholarship for SC Students",
+        "nameHi": "अनुसूचित जाति छात्रों के लिए पोस्ट-मैट्रिक छात्रवृत्ति",
+        "ministry": "Ministry of Social Justice & Empowerment",
+        "type": "central",
+        "category": [
+            "education",
+            "sc-st-welfare"
+        ],
+        "eligibility": {
+            "maxIncome": 250000,
+            "occupations": [
+                "student"
+            ],
+            "ageMin": 15,
+            "ageMax": 35,
+            "gender": "all",
+            "categories": [
+                "sc"
+            ],
+            "states": "all"
+        },
+        "benefits": "Full tuition fee + maintenance allowance for post-matric studies",
+        "benefitsHi": "मैट्रिकोत्तर अध्ययन के लिए पूर्ण ट्यूशन फीस + रखरखाव भत्ता",
+        "applicationUrl": "https://scholarships.gov.in",
+        "description": "Financial assistance to SC students studying at post-matriculation level to complete their education.",
+        "descriptionHi": "मैट्रिकोत्तर स्तर पर पढ़ रहे अनुसूचित जाति के छात्रों को शिक्षा पूरी करने के लिए वित्तीय सहायता।",
+        "documents": [
+            "Caste Certificate",
+            "Income Certificate",
+            "Marksheets",
+            "Admission Letter",
+            "Bank Account"
+        ],
+        "steps": [
+            "Register on National Scholarship Portal (scholarships.gov.in)",
+            "Select 'Post-Matric Scholarship for SC'",
+            "Fill application with academic and personal details",
+            "Upload required documents",
+            "Submit and track application status"
+        ]
+    },
+    {
+        "id": "scholarship-st",
+        "name": "Post-Matric Scholarship for ST Students",
+        "nameHi": "अनुसूचित जनजाति छात्रों के लिए पोस्ट-मैट्रिक छात्रवृत्ति",
+        "ministry": "Ministry of Tribal Affairs",
+        "type": "central",
+        "category": [
+            "education",
+            "sc-st-welfare"
+        ],
+        "eligibility": {
+            "maxIncome": 250000,
+            "occupations": [
+                "student"
+            ],
+            "ageMin": 15,
+            "ageMax": 35,
+            "gender": "all",
+            "categories": [
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "Full tuition fee + maintenance allowance for post-matric studies",
+        "benefitsHi": "मैट्रिकोत्तर अध्ययन के लिए पूर्ण ट्यूशन फीस + रखरखाव भत्ता",
+        "applicationUrl": "https://scholarships.gov.in",
+        "description": "Financial assistance for ST students for post-matric education in recognized institutions.",
+        "descriptionHi": "मान्यता प्राप्त संस्थानों में मैट्रिकोत्तर शिक्षा के लिए अनुसूचित जनजाति के छात्रों को वित्तीय सहायता।",
+        "documents": [
+            "Tribe Certificate",
+            "Income Certificate",
+            "Marksheets",
+            "Admission Letter",
+            "Bank Account"
+        ],
+        "steps": [
+            "Register on National Scholarship Portal",
+            "Select 'Post-Matric Scholarship for ST'",
+            "Fill application form",
+            "Upload documents",
+            "Submit and track status"
+        ]
+    },
+    {
+        "id": "ujjwala-yojana",
+        "name": "PM Ujjwala Yojana",
+        "nameHi": "प्रधानमंत्री उज्ज्वला योजना",
+        "ministry": "Ministry of Petroleum & Natural Gas",
+        "type": "central",
+        "category": [
+            "women-child",
+            "household"
+        ],
+        "eligibility": {
+            "maxIncome": 200000,
+            "occupations": [
+                "any"
+            ],
+            "ageMin": 18,
+            "ageMax": null,
+            "gender": "female",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "Free LPG connection with ₹1,600 subsidy for first refill and stove",
+        "benefitsHi": "मुफ्त एलपीजी कनेक्शन, पहली रिफिल और स्टोव के लिए ₹1,600 सब्सिडी",
+        "applicationUrl": "https://www.pmuy.gov.in",
+        "description": "Provides free LPG connections to women from BPL households to replace unclean cooking fuels.",
+        "descriptionHi": "अशुद्ध खाना पकाने के ईंधन को बदलने के लिए बीपीएल परिवारों की महिलाओं को मुफ्त एलपीजी कनेक्शन।",
+        "documents": [
+            "Aadhaar Card",
+            "BPL Card/Ration Card",
+            "Bank Account",
+            "Passport Photo"
+        ],
+        "steps": [
+            "Visit nearest LPG distributor",
+            "Fill PMUY application form",
+            "Submit Aadhaar and BPL proof",
+            "Receive free LPG connection"
+        ]
+    },
+    {
+        "id": "atal-pension",
+        "name": "Atal Pension Yojana",
+        "nameHi": "अटल पेंशन योजना",
+        "ministry": "Ministry of Finance",
+        "type": "central",
+        "category": [
+            "pension",
+            "financial-support"
+        ],
+        "eligibility": {
+            "maxIncome": null,
+            "occupations": [
+                "any"
+            ],
+            "ageMin": 18,
+            "ageMax": 40,
+            "gender": "all",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "Guaranteed monthly pension of ₹1,000 to ₹5,000 after age 60",
+        "benefitsHi": "60 वर्ष की आयु के बाद ₹1,000 से ₹5,000 तक की गारंटीड मासिक पेंशन",
+        "applicationUrl": "https://enps.nsdl.com/eNPS/NationalPensionSystem.html",
+        "description": "Pension scheme for unorganized sector workers with guaranteed minimum pension after 60.",
+        "descriptionHi": "असंगठित क्षेत्र के श्रमिकों के लिए 60 के बाद गारंटीड न्यूनतम पेंशन योजना।",
+        "documents": [
+            "Aadhaar Card",
+            "Bank/Post Office Savings Account",
+            "Mobile Number"
+        ],
+        "steps": [
+            "Visit your bank or post office",
+            "Fill APY registration form",
+            "Choose pension amount (₹1K-5K/month)",
+            "Set up auto-debit for monthly contributions",
+            "Pension starts at age 60"
+        ]
+    },
+    {
+        "id": "pm-vishwakarma",
+        "name": "PM Vishwakarma Yojana",
+        "nameHi": "पीएम विश्वकर्मा योजना",
+        "ministry": "Ministry of Micro, Small & Medium Enterprises",
+        "type": "central",
+        "category": [
+            "skill-development",
+            "business",
+            "financial-support"
+        ],
+        "eligibility": {
+            "maxIncome": 500000,
+            "occupations": [
+                "artisan",
+                "carpenter",
+                "blacksmith",
+                "goldsmith",
+                "potter",
+                "weaver",
+                "self-employed"
+            ],
+            "ageMin": 18,
+            "ageMax": null,
+            "gender": "all",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "Skill training + toolkit grant of ₹15,000 + collateral-free loans up to ₹3 lakh at 5% interest",
+        "benefitsHi": "कौशल प्रशिक्षण + ₹15,000 टूलकिट अनुदान + 5% ब्याज पर ₹3 लाख तक बिना गारंटी ऋण",
+        "applicationUrl": "https://pmvishwakarma.gov.in",
+        "description": "End-to-end support for traditional artisans and craftspeople through training, tools, and credit.",
+        "descriptionHi": "प्रशिक्षण, उपकरण और ऋण के माध्यम से पारंपरिक कारीगरों के लिए संपूर्ण सहायता।",
+        "documents": [
+            "Aadhaar Card",
+            "Skill Certificate (if any)",
+            "Bank Account",
+            "Caste Certificate (optional)"
+        ],
+        "steps": [
+            "Register on pmvishwakarma.gov.in via CSC",
+            "Verify Aadhaar and identity",
+            "Attend skill verification process",
+            "Receive PM Vishwakarma Certificate and ID",
+            "Apply for toolkit grant and loan"
+        ]
+    },
+    {
+        "id": "naps",
+        "name": "National Apprenticeship Promotion Scheme",
+        "nameHi": "राष्ट्रीय शिक्षुता संवर्धन योजना",
+        "ministry": "Ministry of Skill Development & Entrepreneurship",
+        "type": "central",
+        "category": [
+            "skill-development",
+            "education"
+        ],
+        "eligibility": {
+            "maxIncome": null,
+            "occupations": [
+                "student",
+                "unemployed"
+            ],
+            "ageMin": 14,
+            "ageMax": 30,
+            "gender": "all",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "Stipend of ₹5,000-₹9,000/month during apprenticeship + skill certificate",
+        "benefitsHi": "शिक्षुता के दौरान ₹5,000-₹9,000/माह वजीफा + कौशल प्रमाणपत्र",
+        "applicationUrl": "https://www.apprenticeshipindia.gov.in",
+        "description": "Provides apprenticeship opportunities in various trades with stipend support.",
+        "descriptionHi": "विभिन्न ट्रेडों में वजीफा सहायता के साथ शिक्षुता के अवसर प्रदान करता है।",
+        "documents": [
+            "Aadhaar Card",
+            "Education Certificates",
+            "Bank Account"
+        ],
+        "steps": [
+            "Register on apprenticeshipindia.gov.in",
+            "Search for apprenticeship opportunities",
+            "Apply to establishments",
+            "Sign apprenticeship contract",
+            "Start training and receive stipend"
+        ]
+    },
+    {
+        "id": "pm-svanidhi",
+        "name": "PM SVANidhi - Street Vendor Loan",
+        "nameHi": "पीएम स्वनिधि - स्ट्रीट वेंडर ऋण",
+        "ministry": "Ministry of Housing & Urban Affairs",
+        "type": "central",
+        "category": [
+            "business",
+            "financial-support"
+        ],
+        "eligibility": {
+            "maxIncome": 300000,
+            "occupations": [
+                "street-vendor",
+                "self-employed"
+            ],
+            "ageMin": 18,
+            "ageMax": null,
+            "gender": "all",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "Working capital loan of ₹10,000 (1st), ₹20,000 (2nd), ₹50,000 (3rd) + interest subsidy of 7%",
+        "benefitsHi": "₹10,000-₹50,000 कार्यशील पूंजी ऋण + 7% ब्याज सब्सिडी",
+        "applicationUrl": "https://pmsvanidhi.mohua.gov.in",
+        "description": "Micro-credit facility for street vendors to restart livelihoods affected by COVID-19.",
+        "descriptionHi": "सड़क विक्रेताओं के लिए आजीविका पुनः शुरू करने हेतु सूक्ष्म-ऋण सुविधा।",
+        "documents": [
+            "Aadhaar Card",
+            "Vending Certificate/ID",
+            "Bank Account"
+        ],
+        "steps": [
+            "Visit pmsvanidhi.mohua.gov.in",
+            "Apply online or through ULB/bank",
+            "Submit vending certificate",
+            "Receive loan in bank account",
+            "Repay to avail higher loan amounts"
+        ]
+    },
+    {
+        "id": "ignoaps",
+        "name": "Indira Gandhi National Old Age Pension",
+        "nameHi": "इंदिरा गांधी राष्ट्रीय वृद्धावस्था पेंशन",
+        "ministry": "Ministry of Rural Development",
+        "type": "central",
+        "category": [
+            "pension",
+            "senior-citizen"
+        ],
+        "eligibility": {
+            "maxIncome": 200000,
+            "occupations": [
+                "any"
+            ],
+            "ageMin": 60,
+            "ageMax": null,
+            "gender": "all",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "Monthly pension of ₹200 (age 60-79) or ₹500 (age 80+) from Central Govt + state top-up",
+        "benefitsHi": "केंद्र सरकार से ₹200 (60-79 वर्ष) या ₹500 (80+ वर्ष) मासिक पेंशन + राज्य अतिरिक्त",
+        "applicationUrl": "https://nsap.nic.in",
+        "description": "Monthly pension for BPL senior citizens to ensure financial security in old age.",
+        "descriptionHi": "वृद्धावस्था में वित्तीय सुरक्षा के लिए बीपीएल वरिष्ठ नागरिकों को मासिक पेंशन।",
+        "documents": [
+            "Aadhaar Card",
+            "Age Proof",
+            "BPL Certificate",
+            "Bank Account"
+        ],
+        "steps": [
+            "Visit Block/District office or Panchayat",
+            "Fill IGNOAPS application form",
+            "Submit age and BPL proof",
+            "Application verified by local authority",
+            "Pension credited to bank account monthly"
+        ]
+    },
+    {
+        "id": "pmsby",
+        "name": "PM Suraksha Bima Yojana",
+        "nameHi": "प्रधानमंत्री सुरक्षा बीमा योजना",
+        "ministry": "Ministry of Finance",
+        "type": "central",
+        "category": [
+            "insurance",
+            "financial-support"
+        ],
+        "eligibility": {
+            "maxIncome": null,
+            "occupations": [
+                "any"
+            ],
+            "ageMin": 18,
+            "ageMax": 70,
+            "gender": "all",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "Accidental death & disability insurance cover of ₹2 lakh at just ₹20/year premium",
+        "benefitsHi": "मात्र ₹20/वर्ष प्रीमियम पर ₹2 लाख का दुर्घटना मृत्यु और विकलांगता बीमा",
+        "applicationUrl": "https://www.jansuraksha.gov.in",
+        "description": "Affordable accidental insurance scheme for all bank account holders aged 18-70.",
+        "descriptionHi": "18-70 आयु के सभी बैंक खाताधारकों के लिए किफायती दुर्घटना बीमा योजना।",
+        "documents": [
+            "Aadhaar Card",
+            "Bank Account with auto-debit consent"
+        ],
+        "steps": [
+            "Visit your bank branch or net banking",
+            "Fill PMSBY enrollment form",
+            "Give auto-debit consent for ₹20/year",
+            "Coverage active from June 1 to May 31"
+        ]
+    },
+    {
+        "id": "pmjjby",
+        "name": "PM Jeevan Jyoti Bima Yojana",
+        "nameHi": "प्रधानमंत्री जीवन ज्योति बीमा योजना",
+        "ministry": "Ministry of Finance",
+        "type": "central",
+        "category": [
+            "insurance",
+            "financial-support"
+        ],
+        "eligibility": {
+            "maxIncome": null,
+            "occupations": [
+                "any"
+            ],
+            "ageMin": 18,
+            "ageMax": 50,
+            "gender": "all",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "Life insurance cover of ₹2 lakh at ₹436/year premium",
+        "benefitsHi": "₹436/वर्ष प्रीमियम पर ₹2 लाख का जीवन बीमा कवर",
+        "applicationUrl": "https://www.jansuraksha.gov.in",
+        "description": "Affordable life insurance for all bank account holders aged 18-50.",
+        "descriptionHi": "18-50 आयु के सभी बैंक खाताधारकों के लिए किफायती जीवन बीमा।",
+        "documents": [
+            "Aadhaar Card",
+            "Bank Account",
+            "Nominee Details"
+        ],
+        "steps": [
+            "Visit bank branch or use net banking",
+            "Fill PMJJBY enrollment form",
+            "Provide nominee details",
+            "Auto-debit of ₹436/year from account",
+            "Coverage from June 1 to May 31 annually"
+        ]
+    },
+    {
+        "id": "stand-up-india",
+        "name": "Stand-Up India Scheme",
+        "nameHi": "स्टैंड-अप इंडिया योजना",
+        "ministry": "Ministry of Finance",
+        "type": "central",
+        "category": [
+            "business",
+            "women-child",
+            "sc-st-welfare"
+        ],
+        "eligibility": {
+            "maxIncome": null,
+            "occupations": [
+                "self-employed",
+                "business",
+                "unemployed"
+            ],
+            "ageMin": 18,
+            "ageMax": null,
+            "gender": "all",
+            "categories": [
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "Bank loans from ₹10 lakh to ₹1 crore for greenfield enterprises",
+        "benefitsHi": "नए उद्यमों के लिए ₹10 लाख से ₹1 करोड़ तक बैंक ऋण",
+        "applicationUrl": "https://www.standupmitra.in",
+        "description": "Facilitates bank loans for SC/ST and women entrepreneurs for setting up greenfield enterprises.",
+        "descriptionHi": "नए उद्यम स्थापित करने के लिए अनुसूचित जाति/जनजाति और महिला उद्यमियों को बैंक ऋण।",
+        "documents": [
+            "Aadhaar Card",
+            "Caste Certificate (for SC/ST)",
+            "Business Plan",
+            "Address Proof"
+        ],
+        "steps": [
+            "Visit standupmitra.in",
+            "Register and submit loan application",
+            "Connect with bank branch",
+            "Submit detailed business plan",
+            "Loan sanctioned after assessment"
+        ]
+    },
+    {
+        "id": "stand-up-india-women",
+        "name": "Stand-Up India (Women Entrepreneur)",
+        "nameHi": "स्टैंड-अप इंडिया (महिला उद्यमी)",
+        "ministry": "Ministry of Finance",
+        "type": "central",
+        "category": [
+            "business",
+            "women-child"
+        ],
+        "eligibility": {
+            "maxIncome": null,
+            "occupations": [
+                "self-employed",
+                "business",
+                "unemployed"
+            ],
+            "ageMin": 18,
+            "ageMax": null,
+            "gender": "female",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "Bank loans from ₹10 lakh to ₹1 crore for greenfield enterprises by women",
+        "benefitsHi": "महिलाओं द्वारा नए उद्यमों के लिए ₹10 लाख से ₹1 करोड़ तक बैंक ऋण",
+        "applicationUrl": "https://www.standupmitra.in",
+        "description": "Bank loans for women entrepreneurs for starting new manufacturing, services or trading ventures.",
+        "descriptionHi": "नई विनिर्माण, सेवा या व्यापार उद्यम शुरू करने के लिए महिला उद्यमियों को बैंक ऋण।",
+        "documents": [
+            "Aadhaar Card",
+            "Business Plan",
+            "Address Proof",
+            "Bank Account"
+        ],
+        "steps": [
+            "Visit standupmitra.in",
+            "Register as woman entrepreneur",
+            "Submit loan application with business plan",
+            "Bank assessment and approval",
+            "Loan disbursed for greenfield enterprise"
+        ]
+    },
+    {
+        "id": "nrega",
+        "name": "MGNREGA - Mahatma Gandhi NREGA",
+        "nameHi": "मनरेगा - महात्मा गांधी नरेगा",
+        "ministry": "Ministry of Rural Development",
+        "type": "central",
+        "category": [
+            "employment",
+            "rural"
+        ],
+        "eligibility": {
+            "maxIncome": null,
+            "occupations": [
+                "unemployed",
+                "labourer",
+                "farmer"
+            ],
+            "ageMin": 18,
+            "ageMax": null,
+            "gender": "all",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "100 days guaranteed employment per year at minimum wage (₹267-₹333/day varies by state)",
+        "benefitsHi": "न्यूनतम मजदूरी पर प्रति वर्ष 100 दिन की गारंटीड रोजगार",
+        "applicationUrl": "https://nrega.dord.gov.in",
+        "description": "Legal guarantee of 100 days of wage employment per year to rural household adults willing to do unskilled manual work.",
+        "descriptionHi": "अकुशल शारीरिक कार्य करने के इच्छुक ग्रामीण परिवारों को प्रति वर्ष 100 दिन मजदूरी रोजगार की कानूनी गारंटी।",
+        "documents": [
+            "Aadhaar Card",
+            "Job Card (issued by Gram Panchayat)",
+            "Bank Account"
+        ],
+        "steps": [
+            "Visit Gram Panchayat office",
+            "Apply for NREGA Job Card",
+            "Receive Job Card within 15 days",
+            "Demand work in writing",
+            "Work provided within 15 days of demand"
+        ]
+    },
+    {
+        "id": "pmegp",
+        "name": "PM Employment Generation Programme",
+        "nameHi": "प्रधानमंत्री रोजगार सृजन कार्यक्रम",
+        "ministry": "Ministry of MSME",
+        "type": "central",
+        "category": [
+            "business",
+            "employment"
+        ],
+        "eligibility": {
+            "maxIncome": null,
+            "occupations": [
+                "unemployed",
+                "self-employed",
+                "student"
+            ],
+            "ageMin": 18,
+            "ageMax": null,
+            "gender": "all",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "Subsidy of 15-35% on projects up to ₹50 lakh (manufacturing) or ₹20 lakh (service)",
+        "benefitsHi": "₹50 लाख (विनिर्माण) या ₹20 लाख (सेवा) तक की परियोजनाओं पर 15-35% सब्सिडी",
+        "applicationUrl": "https://www.kviconline.gov.in",
+        "description": "Credit-linked subsidy programme for setting up micro enterprises in manufacturing and service sectors.",
+        "descriptionHi": "विनिर्माण और सेवा क्षेत्रों में सूक्ष्म उद्यम स्थापित करने के लिए ऋण-संबद्ध सब्सिडी कार्यक्रम।",
+        "documents": [
+            "Aadhaar Card",
+            "Qualification Certificate",
+            "Project Report",
+            "Caste Certificate (if applicable)"
+        ],
+        "steps": [
+            "Apply online on kviconline.gov.in",
+            "Submit detailed project report",
+            "Application screened by KVIC/DIC/Bank",
+            "Loan sanctioned by bank",
+            "Subsidy credited after project setup"
+        ]
+    },
+    {
+        "id": "jan-dhan",
+        "name": "PM Jan Dhan Yojana",
+        "nameHi": "प्रधानमंत्री जन धन योजना",
+        "ministry": "Ministry of Finance",
+        "type": "central",
+        "category": [
+            "financial-support"
+        ],
+        "eligibility": {
+            "maxIncome": null,
+            "occupations": [
+                "any"
+            ],
+            "ageMin": 10,
+            "ageMax": null,
+            "gender": "all",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "Zero-balance bank account + RuPay debit card + ₹2 lakh accident insurance + ₹30,000 life cover",
+        "benefitsHi": "शून्य-शेष बैंक खाता + रुपे डेबिट कार्ड + ₹2 लाख दुर्घटना बीमा + ₹30,000 जीवन बीमा",
+        "applicationUrl": "https://www.pmjdy.gov.in",
+        "description": "Financial inclusion program ensuring every Indian household has a bank account with insurance benefits.",
+        "descriptionHi": "प्रत्येक भारतीय परिवार को बीमा लाभ के साथ बैंक खाता सुनिश्चित करने वाला वित्तीय समावेशन कार्यक्रम।",
+        "documents": [
+            "Aadhaar Card or any ID proof",
+            "Address Proof"
+        ],
+        "steps": [
+            "Visit nearest bank branch",
+            "Fill account opening form",
+            "Submit Aadhaar/ID proof",
+            "Get zero-balance account with RuPay card",
+            "Activate mobile banking"
+        ]
+    },
+    {
+        "id": "matru-vandana",
+        "name": "PM Matru Vandana Yojana",
+        "nameHi": "प्रधानमंत्री मातृ वंदना योजना",
+        "ministry": "Ministry of Women & Child Development",
+        "type": "central",
+        "category": [
+            "women-child",
+            "healthcare"
+        ],
+        "eligibility": {
+            "maxIncome": null,
+            "occupations": [
+                "any"
+            ],
+            "ageMin": 19,
+            "ageMax": 45,
+            "gender": "female",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "₹5,000 cash incentive for first live birth + ₹6,000 for second (if girl child)",
+        "benefitsHi": "पहले जीवित जन्म के लिए ₹5,000 + दूसरे (बालिका) के लिए ₹6,000 नकद प्रोत्साहन",
+        "applicationUrl": "https://pmmvy.wcd.gov.in",
+        "description": "Maternity benefit for pregnant women and lactating mothers for first two live births.",
+        "descriptionHi": "गर्भवती महिलाओं और स्तनपान कराने वाली माताओं के लिए पहले दो जीवित जन्मों हेतु मातृत्व लाभ।",
+        "documents": [
+            "Aadhaar Card",
+            "MCP Card",
+            "Bank Account",
+            "Pregnancy Registration"
+        ],
+        "steps": [
+            "Register at nearest Anganwadi Centre",
+            "Fill PMMVY form after pregnancy confirmation",
+            "Submit MCP card and bank details",
+            "Receive ₹5,000 in 3 installments",
+            "Second child (girl): additional ₹6,000"
+        ]
+    },
+    {
+        "id": "kcc",
+        "name": "Kisan Credit Card",
+        "nameHi": "किसान क्रेडिट कार्ड",
+        "ministry": "Ministry of Agriculture & Farmers Welfare",
+        "type": "central",
+        "category": [
+            "agriculture",
+            "financial-support"
+        ],
+        "eligibility": {
+            "maxIncome": null,
+            "occupations": [
+                "farmer"
+            ],
+            "ageMin": 18,
+            "ageMax": 75,
+            "gender": "all",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "Short-term crop loans at 4% interest (with subsidy) + personal accident insurance of ₹50,000",
+        "benefitsHi": "4% ब्याज पर अल्पकालिक फसल ऋण (सब्सिडी सहित) + ₹50,000 व्यक्तिगत दुर्घटना बीमा",
+        "applicationUrl": "https://pmkisan.gov.in",
+        "description": "Credit card facility for farmers to meet agricultural and allied activities expenses.",
+        "descriptionHi": "कृषि और संबद्ध गतिविधियों के खर्चों को पूरा करने के लिए किसानों को क्रेडिट कार्ड सुविधा।",
+        "documents": [
+            "Aadhaar Card",
+            "Land Records",
+            "Bank Account",
+            "Passport Photo"
+        ],
+        "steps": [
+            "Visit nearest bank branch",
+            "Fill KCC application form",
+            "Submit land records and KYC",
+            "Credit limit sanctioned based on land holding",
+            "Withdraw as needed, repay after harvest"
+        ]
+    },
+    {
+        "id": "skill-india",
+        "name": "Skill India - PMKVY",
+        "nameHi": "स्किल इंडिया - पीएमकेवीवाई",
+        "ministry": "Ministry of Skill Development & Entrepreneurship",
+        "type": "central",
+        "category": [
+            "skill-development",
+            "education"
+        ],
+        "eligibility": {
+            "maxIncome": null,
+            "occupations": [
+                "any"
+            ],
+            "ageMin": 15,
+            "ageMax": 45,
+            "gender": "all",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "Free skill training + certification + placement assistance + ₹8,000 reward on certification",
+        "benefitsHi": "मुफ्त कौशल प्रशिक्षण + प्रमाणन + प्लेसमेंट सहायता + प्रमाणन पर ₹8,000 पुरस्कार",
+        "applicationUrl": "https://www.skillindia.gov.in",
+        "description": "Free short-term skill training and certification in various job roles to improve employability.",
+        "descriptionHi": "रोजगार क्षमता बढ़ाने के लिए विभिन्न कार्य भूमिकाओं में मुफ्त अल्पकालिक कौशल प्रशिक्षण और प्रमाणन।",
+        "documents": [
+            "Aadhaar Card",
+            "Education Certificate"
+        ],
+        "steps": [
+            "Visit skillindia.gov.in or nearest PMKVY center",
+            "Choose a skill course",
+            "Enroll and attend training (free)",
+            "Pass assessment and get certified",
+            "Receive ₹8,000 reward and placement support"
+        ]
+    },
+    {
+        "id": "startup-india",
+        "name": "Startup India Scheme",
+        "nameHi": "स्टार्टअप इंडिया योजना",
+        "ministry": "Department for Promotion of Industry & Internal Trade",
+        "type": "central",
+        "category": [
+            "business",
+            "startup"
+        ],
+        "eligibility": {
+            "maxIncome": null,
+            "occupations": [
+                "self-employed",
+                "business",
+                "student"
+            ],
+            "ageMin": 18,
+            "ageMax": null,
+            "gender": "all",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "Tax exemption for 3 years + self-certification for labor laws + fast-track patent filing + fund of funds access",
+        "benefitsHi": "3 साल कर छूट + श्रम कानूनों में स्व-प्रमाणन + तेज पेटेंट फाइलिंग + फंड ऑफ फंड्स",
+        "applicationUrl": "https://www.startupindia.gov.in",
+        "description": "Comprehensive support for startups including tax benefits, funding access, and regulatory simplification.",
+        "descriptionHi": "कर लाभ, वित्तपोषण पहुंच और नियामक सरलीकरण सहित स्टार्टअप के लिए व्यापक सहायता।",
+        "documents": [
+            "Certificate of Incorporation",
+            "PAN Card",
+            "Business Plan",
+            "Aadhaar Card"
+        ],
+        "steps": [
+            "Register on startupindia.gov.in",
+            "Get DPIIT Recognition number",
+            "Apply for tax exemption under Section 80-IAC",
+            "Access Startup India Hub for mentorship",
+            "Apply for Fund of Funds through SIDBI"
+        ]
+    },
+    {
+        "id": "digital-india-internship",
+        "name": "Digital India Internship Scheme",
+        "nameHi": "डिजिटल इंडिया इंटर्नशिप योजना",
+        "ministry": "Ministry of Electronics & IT",
+        "type": "central",
+        "category": [
+            "education",
+            "skill-development"
+        ],
+        "eligibility": {
+            "maxIncome": null,
+            "occupations": [
+                "student"
+            ],
+            "ageMin": 18,
+            "ageMax": 25,
+            "gender": "all",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "Internship with MeitY + ₹10,000/month stipend + certificate + exposure to govt IT projects",
+        "benefitsHi": "MeitY में इंटर्नशिप + ₹10,000/माह वजीफा + प्रमाणपत्र + सरकारी IT परियोजनाओं में अनुभव",
+        "applicationUrl": "https://www.digitalindia.gov.in",
+        "description": "Internship opportunities for students in B.Tech/M.Tech/MCA to work on Digital India initiatives.",
+        "descriptionHi": "डिजिटल इंडिया पहलों पर काम करने के लिए B.Tech/M.Tech/MCA छात्रों को इंटर्नशिप अवसर।",
+        "documents": [
+            "College ID",
+            "Aadhaar Card",
+            "Marksheets",
+            "Resume"
+        ],
+        "steps": [
+            "Check announcements on digitalindia.gov.in",
+            "Apply during open application window",
+            "Selection based on academic merit",
+            "Complete 2-6 month internship",
+            "Receive stipend and certificate"
+        ]
+    },
+    {
+        "id": "fasal-bima",
+        "name": "PM Fasal Bima Yojana",
+        "nameHi": "प्रधानमंत्री फसल बीमा योजना",
+        "ministry": "Ministry of Agriculture & Farmers Welfare",
+        "type": "central",
+        "category": [
+            "agriculture",
+            "insurance"
+        ],
+        "eligibility": {
+            "maxIncome": null,
+            "occupations": [
+                "farmer"
+            ],
+            "ageMin": 18,
+            "ageMax": null,
+            "gender": "all",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "Crop insurance at 2% premium (Kharif), 1.5% (Rabi), 5% (horticulture) with full sum insured",
+        "benefitsHi": "2% प्रीमियम (खरीफ), 1.5% (रबी) पर पूर्ण बीमित राशि के साथ फसल बीमा",
+        "applicationUrl": "https://pmfby.gov.in",
+        "description": "Comprehensive crop insurance against crop loss due to natural calamities, pests, and diseases.",
+        "descriptionHi": "प्राकृतिक आपदाओं, कीटों और रोगों से फसल हानि के विरुद्ध व्यापक फसल बीमा।",
+        "documents": [
+            "Aadhaar Card",
+            "Land Records",
+            "Sowing Certificate",
+            "Bank Account"
+        ],
+        "steps": [
+            "Visit bank, CSC, or pmfby.gov.in",
+            "Apply before sowing season deadline",
+            "Pay subsidized premium (2% Kharif / 1.5% Rabi)",
+            "In case of crop loss, report within 72 hours",
+            "Claim settled based on crop cutting experiments"
+        ]
+    },
+    {
+        "id": "obc-scholarship",
+        "name": "Pre-Matric Scholarship for OBC Students",
+        "nameHi": "ओबीसी छात्रों के लिए प्री-मैट्रिक छात्रवृत्ति",
+        "ministry": "Ministry of Social Justice & Empowerment",
+        "type": "central",
+        "category": [
+            "education",
+            "sc-st-welfare"
+        ],
+        "eligibility": {
+            "maxIncome": 250000,
+            "occupations": [
+                "student"
+            ],
+            "ageMin": 6,
+            "ageMax": 18,
+            "gender": "all",
+            "categories": [
+                "obc"
+            ],
+            "states": "all"
+        },
+        "benefits": "Tuition fee reimbursement + maintenance allowance for classes 1 to 10",
+        "benefitsHi": "कक्षा 1 से 10 के लिए ट्यूशन फीस प्रतिपूर्ति + रखरखाव भत्ता",
+        "applicationUrl": "https://scholarships.gov.in",
+        "description": "Financial assistance for OBC students studying in pre-matric classes (1-10) in recognized schools.",
+        "descriptionHi": "मान्यता प्राप्त स्कूलों में प्री-मैट्रिक कक्षाओं (1-10) में पढ़ रहे ओबीसी छात्रों को वित्तीय सहायता।",
+        "documents": [
+            "OBC Certificate",
+            "Income Certificate",
+            "School Enrollment",
+            "Bank Account"
+        ],
+        "steps": [
+            "Register on National Scholarship Portal",
+            "Select Pre-Matric Scholarship for OBC",
+            "Fill application with school details",
+            "Upload certificates",
+            "Submit before deadline"
+        ]
+    },
+    {
+        "id": "free-ration",
+        "name": "PM Garib Kalyan Anna Yojana",
+        "nameHi": "प्रधानमंत्री गरीब कल्याण अन्न योजना",
+        "ministry": "Ministry of Consumer Affairs",
+        "type": "central",
+        "category": [
+            "food-security",
+            "financial-support"
+        ],
+        "eligibility": {
+            "maxIncome": 150000,
+            "occupations": [
+                "any"
+            ],
+            "ageMin": 0,
+            "ageMax": null,
+            "gender": "all",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all"
+        },
+        "benefits": "5 kg free foodgrains (rice/wheat) per person per month to all ration card holders",
+        "benefitsHi": "सभी राशन कार्ड धारकों को प्रति व्यक्ति प्रति माह 5 किलो मुफ्त अनाज (चावल/गेहूं)",
+        "applicationUrl": "https://nfsa.gov.in",
+        "description": "Free foodgrains distribution to approximately 80 crore beneficiaries under National Food Security Act.",
+        "descriptionHi": "राष्ट्रीय खाद्य सुरक्षा अधिनियम के तहत लगभग 80 करोड़ लाभार्थियों को मुफ्त अनाज वितरण।",
+        "documents": [
+            "Ration Card",
+            "Aadhaar Card"
+        ],
+        "steps": [
+            "Ensure you have a valid ration card",
+            "Link Aadhaar with ration card",
+            "Visit nearest Fair Price Shop",
+            "Authenticate via Aadhaar/biometric",
+            "Collect 5 kg free grains per person"
+        ]
+    },
+    {
+        "id": "minority-scholarship",
+        "name": "Merit-cum-Means Scholarship for Minorities",
+        "nameHi": "अल्पसंख्यकों के लिए मेरिट-कम-मीन्स छात्रवृत्ति",
+        "ministry": "Ministry of Minority Affairs",
+        "type": "central",
+        "category": [
+            "education"
+        ],
+        "eligibility": {
+            "maxIncome": 250000,
+            "occupations": [
+                "student"
+            ],
+            "ageMin": 17,
+            "ageMax": 35,
+            "gender": "all",
+            "categories": [
+                "minority"
+            ],
+            "states": "all"
+        },
+        "benefits": "Full tuition fee (up to ₹20,000) + maintenance allowance for professional/technical courses",
+        "benefitsHi": "पूर्ण ट्यूशन फीस (₹20,000 तक) + व्यावसायिक/तकनीकी पाठ्यक्रमों के लिए रखरखाव भत्ता",
+        "applicationUrl": "https://scholarships.gov.in",
+        "description": "Scholarship for meritorious students from minority communities pursuing professional and technical courses.",
+        "descriptionHi": "व्यावसायिक और तकनीकी पाठ्यक्रम कर रहे अल्पसंख्यक समुदायों के मेधावी छात्रों के लिए छात्रवृत्ति।",
+        "documents": [
+            "Minority Certificate",
+            "Income Certificate",
+            "Marksheets",
+            "Admission Letter"
+        ],
+        "steps": [
+            "Register on National Scholarship Portal",
+            "Select Merit-cum-Means Scholarship",
+            "Fill academic and income details",
+            "Upload minority and income certificates",
+            "Submit before deadline"
+        ]
+    },
+    {
+        "id": "disability-pension",
+        "name": "Indira Gandhi National Disability Pension",
+        "nameHi": "इंदिरा गांधी राष्ट्रीय विकलांगता पेंशन",
+        "ministry": "Ministry of Rural Development",
+        "type": "central",
+        "category": [
+            "pension",
+            "disability"
+        ],
+        "eligibility": {
+            "maxIncome": 200000,
+            "occupations": [
+                "any"
+            ],
+            "ageMin": 18,
+            "ageMax": null,
+            "gender": "all",
+            "categories": [
+                "general",
+                "obc",
+                "sc",
+                "st"
+            ],
+            "states": "all",
+            "disability": true
+        },
+        "benefits": "Monthly pension of ₹300 from Central Govt + state top-up for persons with 80%+ disability",
+        "benefitsHi": "80%+ विकलांगता वाले व्यक्तियों के लिए केंद्र सरकार से ₹300 मासिक पेंशन + राज्य अतिरिक्त",
+        "applicationUrl": "https://nsap.nic.in",
+        "description": "Monthly pension for BPL persons with severe disabilities (80% and above).",
+        "descriptionHi": "गंभीर विकलांगता (80% और अधिक) वाले बीपीएल व्यक्तियों के लिए मासिक पेंशन।",
+        "documents": [
+            "Aadhaar Card",
+            "Disability Certificate (80%+)",
+            "BPL Certificate",
+            "Bank Account"
+        ],
+        "steps": [
+            "Obtain disability certificate from govt hospital",
+            "Visit Block/Panchayat office",
+            "Fill IGNDPS application form",
+            "Submit disability and BPL certificates",
+            "Pension credited monthly after verification"
+        ]
+    }
+]

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="20" fill="#0a0a12"/>
+  <rect x="5" y="0" width="90" height="4" rx="2" fill="#ff9933"/>
+  <rect x="5" y="4" width="90" height="4" rx="2" fill="#ffffff"/>
+  <rect x="5" y="8" width="90" height="4" rx="2" fill="#138808"/>
+  <text x="50" y="62" text-anchor="middle" font-size="38" font-family="Arial" font-weight="bold" fill="#ff9933">S</text>
+  <text x="50" y="85" text-anchor="middle" font-size="14" font-family="Arial" font-weight="600" fill="#a0a0b8">सेवा</text>
+</svg>
