@@ -1,0 +1,1 @@
+AI-Powered Government Scheme Discovery Platform for Indian Citizens. Intelligently match citizens with 30+ government welfare schemes through eligibility scoring, conversational AI chatbot, voice input/output, and PDF export. Built with Next.js, React, and Groq LLaMA 3.3.
